@@ -1850,13 +1850,37 @@ country RS: DFS-ETSI
 	# 60 GHz band channels 1-4, ref: Etsi En 302 567
 	(57000 - 66000 @ 2160), (40)
 
-# Source: https://docs.cntd.ru/document/1300597464?section=text
+# Source:
+# SCRF decision 07-20-03-001 of 07.05.2007, "On the allocation of radio
+# frequency bands for short-range devices", annex 2 as set out in the annex to
+# SCRF decision 21-58-05 of 16.06.2021 (2.4, 5 and 57-66 GHz) and amended by
+# SCRF decisions 22-65-05 of 23.12.2022 (6 GHz) and 23-68-03 of 27.09.2023 (LBT)
+# https://digital.gov.ru/uploaded/files/prilozhenie-k-resheniyu-gkrch-ot-16-iyunya-2021-g--21-58-05.pdf
+# https://adm.digital.gov.ru/app/uploads/files/protokol-22-65-gkrch-23-12-22-dlya-sajta.pdf
+# https://digital.gov.ru/documents/protokol-gkrch-ot-27-09-2023-%E2%84%96-23-68-data-publikaczii-27-09-2023-2
+#
+# Ministry of communications and mass media order 124 of 14.09.2010
+# "On the approval of the rules for the use of radio access equipment. Part I"
+# (up to 802.11n) as amended by MinComm order 129 of 22.04.2015
+# (802.11ac, 802.11ad) and MinDigital order 321 of 06.07.2020 (802.11ax)
+# https://digital.gov.ru/uploaded/files/pr124-10_1.pdf
+# http://publication.pravo.gov.ru/document/0001201505180039
+# http://publication.pravo.gov.ru/document/0001202008070002
+#
+# Government decree 1800 of 20.10.2021 "On the procedure for the registration of
+# radio-electronic equipment and high-frequency devices", annex clause 14
+# as amended by government decree 897 of 01.07.2024
+# (transmitters up to 200 mW in the 5/6 GHz range are exempt from registration)
+# http://publication.pravo.gov.ru/document/0001202110220034
+# http://publication.pravo.gov.ru/document/0001202407010020
 country RU:
 	(2400 - 2483.5 @ 40), (100mW)
+	# Band allocation and registration exemptions both permit 200 mW, but
+	# MinComm order 124 limits 802.11n/ax to 100 mW here, so that applies
 	(5150 - 5350 @ 160), (100 mW), NO-OUTDOOR
 	(5650 - 5850 @ 160), (200 mW), NO-OUTDOOR
 	(5925 - 6425 @ 320), (200 mW), NO-OUTDOOR
-	# 60 GHz band channels 1-4, ref: Changes to NLA 124_Order №129_22042015.pdf
+	# 60 GHz band channels 1-4
 	(57000 - 66000 @ 2160), (40), NO-OUTDOOR
 
 country RW: DFS-FCC
